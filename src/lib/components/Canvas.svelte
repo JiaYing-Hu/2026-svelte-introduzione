@@ -1,0 +1,53 @@
+<script>
+    let size = $state(50);
+    let color = $state('#ff3e00');
+
+    let canvas = document.querySelector('canvas');
+
+    const context = canvas.getContext('2d'); 
+    context.clearRect(0, 0, canvas.width, canvas.height);
+
+    context.fillStyle = color;
+    context.fillRect(10, 10, size, size);
+
+</script>
+
+<h3> Canvas</h3>
+
+<article>
+    <canvas width="100" height="100"></canvas>
+
+    <nav>
+        <label>
+            size: <input type="range">
+        </label>
+
+        <label>
+            color: <input type="color">
+        </label>
+    </nav>
+</article>
+
+<style>
+    article {
+        display: flex;
+        gap: 1em;
+        align-items: end;
+    }
+
+    canvas {
+        border: 1px solid black;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: column;
+        gap: 1em;
+    }
+
+    label {
+        display: flex;
+        gap: 0.5em;
+        align-items: center;
+    }
+</style>
