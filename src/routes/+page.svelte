@@ -1,5 +1,6 @@
 <script>
-    let count = $state(0);
+    let count = $state(2);
+    let doubled = count * 2;
 </script>
 
 <h1>Welcome to SvelteKit</h1>
@@ -8,6 +9,8 @@
 <button onclick={() => count++}>
   Clicks: {count}
 </button>
+
+<span> doubled is {doubled} </span>
 
 <style>
   h1 {
