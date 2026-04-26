@@ -1,16 +1,11 @@
 <script>
-    let count = $state(2);
-    let doubled = $derived(count * 2);
+    import Counter from  '$lib/components/Counter.svelte'; 
 </script>
-
 <h1>Welcome to SvelteKit</h1>
 <p>Visit <a href="https://svelte.dev/docs/kit">svelte.dev/docs/kit</a> to read the documentation</p>
 
-<button onclick={() => count++}>
-  Clicks: {count}
-</button>
+<Counter />
 
-<span> doubled is {doubled} </span>
 
 <style>
   h1 {
