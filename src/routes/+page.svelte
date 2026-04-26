@@ -14,6 +14,8 @@
 
 {#if count > 10 && count < 20}
     <p>count from parent is {count}</p>
+{:else if count >= 30}
+    <p>wow! it's a lot of clicks!</p>
 {/if}
 
 <Canvas />
