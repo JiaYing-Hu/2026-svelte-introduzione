@@ -1,11 +1,11 @@
 <script>
-    let props = $props();
-    let count = $state(props.initialCount);
-    let doubled = $derived(count * 2);
+    let {initialCount} = $props();
+    
+    let doubled = $derived(initialCount * 2);
 </script>
 
-<button onclick={() => count++}>
-  Clicks: {count}
+<button onclick={() => initialCount++}>
+  Clicks: {initialCount}
 </button>
 
 <span> doubled is {doubled} </span>
