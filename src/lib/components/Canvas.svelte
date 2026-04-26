@@ -22,11 +22,11 @@
 
     <nav>
         <label>
-            size: <input type="range">
+            size: <input type="range" bind:value={size} >
         </label>
 
         <label>
-            color: <input type="color">
+            color: <input type="color" bind:value={color} >
         </label>
     </nav>
 </article>
