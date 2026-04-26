@@ -11,5 +11,11 @@
 {@render children()}
 
 <footer>
-	© Polimi 2026
+	<p>© Polimi 2026</p>
 </footer>
+
+<style>
+:global(p) {
+    color: pink;
+  }
+</style>

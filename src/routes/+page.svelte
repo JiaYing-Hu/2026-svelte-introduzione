@@ -9,7 +9,5 @@
   h1 {
     color: purple;
   }
-  p {
-    color: pink;
-  }
+ 
 </style>
