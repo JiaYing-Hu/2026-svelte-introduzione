@@ -1,7 +1,7 @@
 <script>
     let todos = $state([
         { title: "assignment 1", done: false },
-        { title: "assignment 2", done: false },
+        { title: "assignment 2", done: true },
         { title: "assignment 3", done: false }
     ]);
 </script>
@@ -10,6 +10,11 @@
 
 <ul>
     {#each todos as todo}
-        <li>{todo.title}</li>
+        <li>
+            <label>
+                <input type="checkbox" bind:checked={todo.done} />
+                {todo.title}
+            </label>
+        </li>
     {/each}
 </ul>
