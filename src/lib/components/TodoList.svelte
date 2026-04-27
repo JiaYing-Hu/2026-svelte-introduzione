@@ -40,7 +40,7 @@
 </ul>
 
 <style>
-    label{
+    label :global{
         i{ color:blueviolet}
         b{ color:green}
     }
