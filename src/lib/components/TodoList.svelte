@@ -38,3 +38,10 @@
         {@render todoItem(grocery)}
     {/each}
 </ul>
+
+<style>
+    label{
+        i{ color:blueviolet}
+        b{ color:green}
+    }
+</style>
