@@ -1,13 +1,13 @@
 <script>
     let todos = $state([
         { title: "assignment 1", done: false },
-        { title: "assignment 2", done: true },
+        { title: "<i>assignment 2</i>", done: true },
         { title: "assignment 3", done: false }
     ]);
 
     let groceries = $state([
         { title: "apple", done: false },
-        { title: "bread", done: true },
+        { title: "<b>bread</b>", done: true },
         { title: "water", done: false }
     ]);
 </script>
