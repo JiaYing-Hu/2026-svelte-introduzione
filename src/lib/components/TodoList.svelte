@@ -7,33 +7,34 @@
 
     let groceries = $state([
         { title: "apple", done: false },
-        { title: "bread", done: false},
+        { title: "bread", done: true },
         { title: "water", done: false }
     ]);
 </script>
+
+{#snippet todoItem(todo)}
+    <li>
+        <label>
+            <input type="checkbox" bind:checked={todo.done} />
+            {todo.title}
+        </label>
+    </li>
+{/snippet}
 
 <h3>Todo List</h3>
 
 <ul>
     {#each todos as todo}
-        <li>
-            <label>
-                <input type="checkbox" bind:checked={todo.done} />
-                {todo.title}
-            </label>
-        </li>
+      {@render todoItem(todo)}
     {/each}
 </ul>
+
+ 
 
 <h3>Groceries</h3>
 
 <ul>
     {#each groceries as grocery}
-        <li>
-            <label>
-                <input type="checkbox" bind:checked={grocery.done} />
-                {grocery.title}
-            </label>
-        </li>
+        {@render todoItem(grocery)}
     {/each}
 </ul>
